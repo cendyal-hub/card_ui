@@ -1,4 +1,9 @@
+import 'package:card/pages/latihan_card.dart';
 import 'package:flutter/material.dart';
+
+void main() {
+  runApp(const MyApp());
+}
 
 class MyApp extends StatelessWidget {
   const MyApp({super.key});
@@ -8,7 +13,7 @@ class MyApp extends StatelessWidget {
     return MaterialApp(
       title: "card UI",
       theme: ThemeData(useMaterial3: true),
-      // home: ,
+      home: LatihanCard(),
       debugShowCheckedModeBanner: false,
     );
   }
