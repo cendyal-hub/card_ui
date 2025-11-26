@@ -39,6 +39,19 @@ class Mastercard extends StatelessWidget {
                           ),
                         ],
                       ),
+                      SizedBox(height: 40.0),
+                      Container(
+                        alignment: Alignment.centerLeft,
+                        child: Text(
+                          "1234 **** **** 5678",
+                          style: TextStyle(
+                            color: Colors.white,
+                            fontSize: 22.0,
+                            letterSpacing: 2.0,
+                            fontWeight: FontWeight.w500,
+                          ),
+                        ),
+                      ),
                     ],
                   ),
                 ),
