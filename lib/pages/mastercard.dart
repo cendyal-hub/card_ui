@@ -90,6 +90,13 @@ class Mastercard extends StatelessWidget {
                           ),
                         ],
                       ),
+                      Row(
+                        children: [
+                          Text("text", style: TextStyle(fontSize: 10.0)),
+                          Text("text2", style: TextStyle(fontSize: 10.0)),
+                          Text("text3", style: TextStyle(fontSize: 10.0)),
+                        ],
+                      ),
                     ],
                   ),
                 ),
