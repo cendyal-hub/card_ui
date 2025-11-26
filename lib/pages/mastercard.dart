@@ -20,7 +20,7 @@ class Mastercard extends StatelessWidget {
                   ),
                   decoration: BoxDecoration(
                     borderRadius: BorderRadius.circular(24.0),
-                    color: Colors.deepPurple,
+                    color: Color(0xFF1D3B66),
                   ),
                   child: Column(
                     children: [
@@ -80,7 +80,7 @@ class Mastercard extends StatelessWidget {
                               Container(
                                 width: 30.0,
                                 height: 30.0,
-                                margin: EdgeInsets.only(left: 20.0),
+                                margin: EdgeInsets.only(left: 15.0),
                                 decoration: BoxDecoration(
                                   color: Color(0xFFF79E1B),
                                   shape: BoxShape.circle,
