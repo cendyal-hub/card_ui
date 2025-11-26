@@ -30,12 +30,12 @@ class Mastercard extends StatelessWidget {
                           Icon(
                             Icons.credit_card,
                             color: Colors.white70,
-                            size: 32.0,
+                            size: 38.0,
                           ),
                           Icon(
                             Icons.contactless,
                             color: Colors.white54,
-                            size: 32.0,
+                            size: 40.0,
                           ),
                         ],
                       ),
@@ -43,16 +43,16 @@ class Mastercard extends StatelessWidget {
                       Container(
                         alignment: Alignment.centerLeft,
                         child: Text(
-                          "1234 **** **** 5678",
+                          "1234  ****  ****  5678",
                           style: TextStyle(
                             color: Colors.white,
-                            fontSize: 24.0,
+                            fontSize: 28.0,
                             letterSpacing: 2.0,
                             fontWeight: FontWeight.w500,
                           ),
                         ),
                       ),
-                      SizedBox(height: 20.0),
+                      SizedBox(height: 40.0),
                       Row(
                         mainAxisAlignment: MainAxisAlignment.spaceBetween,
                         children: [
@@ -70,19 +70,28 @@ class Mastercard extends StatelessWidget {
                           Stack(
                             children: [
                               Container(
-                                width: 30.0,
-                                height: 30.0,
+                                width: 40.0,
+                                height: 40.0,
+                                margin: EdgeInsets.only(left: 15.0),
+                                decoration: BoxDecoration(
+                                  color: Color(0x99F79E1B),
+                                  shape: BoxShape.circle,
+                                ),
+                              ),
+                              Container(
+                                width: 40.0,
+                                height: 40.0,
                                 decoration: BoxDecoration(
                                   color: Color(0xFFEB001B),
                                   shape: BoxShape.circle,
                                 ),
                               ),
                               Container(
-                                width: 30.0,
-                                height: 30.0,
+                                width: 40.0,
+                                height: 40.0,
                                 margin: EdgeInsets.only(left: 15.0),
                                 decoration: BoxDecoration(
-                                  color: Color(0xFFF79E1B),
+                                  color: Color(0x99F79E1B),
                                   shape: BoxShape.circle,
                                 ),
                               ),
@@ -132,6 +141,7 @@ class Mastercard extends StatelessWidget {
                               ),
                             ],
                           ),
+                          SizedBox(width: 40.0),
                           Text(
                             "MasterCard",
                             style: TextStyle(
