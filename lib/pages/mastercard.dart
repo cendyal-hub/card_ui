@@ -92,6 +92,7 @@ class Mastercard extends StatelessWidget {
                       ),
                       SizedBox(height: 20.0),
                       Row(
+                        mainAxisAlignment: MainAxisAlignment.spaceBetween,
                         children: [
                           Column(
                             crossAxisAlignment: CrossAxisAlignment.start,
@@ -112,7 +113,25 @@ class Mastercard extends StatelessWidget {
                               ),
                             ],
                           ),
-                          Text("text2", style: TextStyle(fontSize: 10.0)),
+                          Column(
+                            crossAxisAlignment: CrossAxisAlignment.start,
+                            children: [
+                              Text(
+                                "CVV",
+                                style: TextStyle(
+                                  fontSize: 14.0,
+                                  color: Colors.white70,
+                                ),
+                              ),
+                              Text(
+                                "6969",
+                                style: TextStyle(
+                                  fontSize: 20.0,
+                                  color: Colors.white,
+                                ),
+                              ),
+                            ],
+                          ),
                           Text("text3", style: TextStyle(fontSize: 10.0)),
                         ],
                       ),
