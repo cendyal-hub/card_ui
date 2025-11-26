@@ -22,6 +22,25 @@ class Mastercard extends StatelessWidget {
                     borderRadius: BorderRadius.circular(4.0),
                     color: Colors.deepPurple,
                   ),
+                  child: Column(
+                    children: [
+                      Row(
+                        mainAxisAlignment: MainAxisAlignment.spaceBetween,
+                        children: [
+                          Icon(
+                            Icons.credit_card,
+                            color: Colors.white70,
+                            size: 32.0,
+                          ),
+                          Icon(
+                            Icons.contactless,
+                            color: Colors.white54,
+                            size: 32.0,
+                          ),
+                        ],
+                      ),
+                    ],
+                  ),
                 ),
               ),
             ],
