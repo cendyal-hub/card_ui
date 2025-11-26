@@ -19,7 +19,7 @@ class Mastercard extends StatelessWidget {
                     horizontal: 28.0,
                   ),
                   decoration: BoxDecoration(
-                    borderRadius: BorderRadius.circular(4.0),
+                    borderRadius: BorderRadius.circular(24.0),
                     color: Colors.deepPurple,
                   ),
                   child: Column(
@@ -48,6 +48,18 @@ class Mastercard extends StatelessWidget {
                             color: Colors.white,
                             fontSize: 22.0,
                             letterSpacing: 2.0,
+                            fontWeight: FontWeight.w500,
+                          ),
+                        ),
+                      ),
+                      SizedBox(height: 20.0),
+                      Container(
+                        alignment: Alignment.centerLeft,
+                        child: Text(
+                          "Cendy Alvianto",
+                          style: TextStyle(
+                            color: Colors.white,
+                            fontSize: 22.0,
                             fontWeight: FontWeight.w500,
                           ),
                         ),
