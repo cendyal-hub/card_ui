@@ -1,4 +1,5 @@
-import 'package:card/pages/latihan_card.dart';
+// import 'package:card/pages/latihan_card.dart';
+import 'package:card/pages/mastercard.dart';
 import 'package:flutter/material.dart';
 
 void main() {
@@ -13,7 +14,7 @@ class MyApp extends StatelessWidget {
     return MaterialApp(
       title: "card UI",
       theme: ThemeData(useMaterial3: true),
-      home: LatihanCard(),
+      home: Mastercard(),
       debugShowCheckedModeBanner: false,
     );
   }
