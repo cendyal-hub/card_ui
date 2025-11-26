@@ -132,7 +132,14 @@ class Mastercard extends StatelessWidget {
                               ),
                             ],
                           ),
-                          Text("text3", style: TextStyle(fontSize: 10.0)),
+                          Text(
+                            "MasterCard",
+                            style: TextStyle(
+                              fontSize: 20.0,
+                              color: Colors.white,
+                              fontWeight: FontWeight.w600,
+                            ),
+                          ),
                         ],
                       ),
                     ],
