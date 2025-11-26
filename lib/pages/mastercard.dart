@@ -46,7 +46,7 @@ class Mastercard extends StatelessWidget {
                           "1234 **** **** 5678",
                           style: TextStyle(
                             color: Colors.white,
-                            fontSize: 22.0,
+                            fontSize: 24.0,
                             letterSpacing: 2.0,
                             fontWeight: FontWeight.w500,
                           ),
@@ -62,7 +62,7 @@ class Mastercard extends StatelessWidget {
                               "Cendy Alvianto",
                               style: TextStyle(
                                 color: Colors.white,
-                                fontSize: 22.0,
+                                fontSize: 24.0,
                                 fontWeight: FontWeight.w500,
                               ),
                             ),
@@ -90,9 +90,28 @@ class Mastercard extends StatelessWidget {
                           ),
                         ],
                       ),
+                      SizedBox(height: 20.0),
                       Row(
                         children: [
-                          Text("text", style: TextStyle(fontSize: 10.0)),
+                          Column(
+                            crossAxisAlignment: CrossAxisAlignment.start,
+                            children: [
+                              Text(
+                                "Expiry Date",
+                                style: TextStyle(
+                                  fontSize: 14.0,
+                                  color: Colors.white70,
+                                ),
+                              ),
+                              Text(
+                                "12/2030",
+                                style: TextStyle(
+                                  fontSize: 20.0,
+                                  color: Colors.white,
+                                ),
+                              ),
+                            ],
+                          ),
                           Text("text2", style: TextStyle(fontSize: 10.0)),
                           Text("text3", style: TextStyle(fontSize: 10.0)),
                         ],
