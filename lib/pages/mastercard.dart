@@ -53,16 +53,28 @@ class Mastercard extends StatelessWidget {
                         ),
                       ),
                       SizedBox(height: 20.0),
-                      Container(
-                        alignment: Alignment.centerLeft,
-                        child: Text(
-                          "Cendy Alvianto",
-                          style: TextStyle(
-                            color: Colors.white,
-                            fontSize: 22.0,
-                            fontWeight: FontWeight.w500,
+                      Row(
+                        children: [
+                          Container(
+                            alignment: Alignment.centerLeft,
+                            child: Text(
+                              "Cendy Alvianto",
+                              style: TextStyle(
+                                color: Colors.white,
+                                fontSize: 22.0,
+                                fontWeight: FontWeight.w500,
+                              ),
+                            ),
                           ),
-                        ),
+                          Container(
+                            width: 30.0,
+                            height: 30.0,
+                            decoration: BoxDecoration(
+                              shape: BoxShape.circle,
+                              color: Colors.orange,
+                            ),
+                          ),
+                        ],
                       ),
                     ],
                   ),
